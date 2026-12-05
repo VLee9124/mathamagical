@@ -4,7 +4,7 @@
   const LINKS = {
     paper: 'https://arxiv.org/pdf/2611.19692',   // the PDF served by arXiv
     arxiv: 'https://arxiv.org/abs/2611.19692',
-    poster: '',       // e.g. 'static/poster.pdf'
+    poster: 'static/poster.pdf',
     code: '',         // 'https://github.com/HCAI-Lab-GT/mathamagical' once the repo is public
     checkpoints: 'https://huggingface.co/leejason2025/mathamagical-checkpoints',
     corpus: 'https://huggingface.co/datasets/leejason2025/mathamagical-3b-data',
